@@ -1,7 +1,7 @@
 # Azure Pack Connector (Phoenix)
 
-# FAQ's
+### [FAQ's](https://github.com/Microsoft/Phoenix/wiki/FAQ's)
 
-## Security Certificates
+### [Known Issues](https://github.com/Microsoft/Phoenix/wiki/Known-Issues)
 
-Azure Pack Connector requires a X.509 certificate for encryption and SSL purposes. These can be self-signed, public, or generated from enterprise PKI.
+### [Roadmap](https://github.com/Microsoft/Phoenix/wiki/Roadmap)
